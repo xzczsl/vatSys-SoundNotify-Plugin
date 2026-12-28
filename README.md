@@ -1,4 +1,4 @@
-# vatSys-Error-Focus-Plugin
+# vatSys-SoundNotify-Plugin
 
 本文件经过脱敏，体验一般。若想找回‘曾经’的体验请联系我或自定义
 
